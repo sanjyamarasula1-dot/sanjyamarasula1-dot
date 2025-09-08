@@ -2,7 +2,7 @@
 <h3 align="center">A passionate Computer Science student & aspiring Python Full Stack developer</h3>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="250" />
+  <img src="https://user-images.githubusercontent.com/85591297/155621436-37921094-7848-41ad-9ba6-d4b17f255b58.gif" width="800" height="500"  />
 </p>
 
 ---
